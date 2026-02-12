@@ -1,0 +1,32 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Mi amor por ti Rubi</title>
+    <meta charset="UTF-8">
+  </head>  
+  <body>
+    <h1>Mi amor por ti Rubi <3 </h1>
+    <p>Mi amor por ti, Rubí, llega hasta los horizontes del universo, donde la materia se desvanece en nuestro conocimiento. Mi amor por ti, Rubí, va mucho más allá de lo que podemos comprender. Somos dos personas, dos cuerpos, dos almas, destinadas a estar juntas por siempre y para siempre.</p>
+    <p>Nuestro amor no es común; es algo maravilloso y especial. Dos almas, desde jóvenes, unidas por el destino, que nunca se separarán y permanecerán juntas hasta el final del tiempo.</p>
+    <h2>Ingredients</h2>
+    <ul>
+      <li>Tu hermosa sonrisa</li>
+      <li>Tu divino cuerpo</li>
+      <li>Tu lindo pelo</li>
+      <li>Tu;Por que tu eres la definicion de perfeccion</li>
+    </ul>  
+    <h2>Instructions</h2>
+    <ol>
+      <li>te amo</li>
+      <li>te amo</li>
+      <li>te amo</li>
+      <li>te amo</li>
+    </ol>
+    <img src="https://i.ibb.co/jv69h5D6/Whats-App-Image-2026-02-11-at-10-55-44-PM.jpg" alt="el amor de mi vida"
+  </body>
+</html>
+
+** end of index.html **
+
